@@ -143,6 +143,7 @@ The following resources by [Shawn Tomkin](https://tomkinpress.com/) are licensed
 * [Ship Classes in Starforged](https://www.ironswornrpg.com/post/ship-classes-in-starforged)
 * [Moves from *Learning From Your Failures in Starforged*](https://tomkinpress.com/blogs/news/learn-from-your-failures-in-starforged)
 * [Spacefaring Interludes](https://tomkinpress.com/blogs/news/spacefaring-interludes)
+* [Community Character Assets](https://discord.com/channels/437120373436186625/470610624842301441)
 
 The following resources by David Hudson (jendave) are used licensed under the [Creative Commons Attribution 4.0 International License (CC-BY)](https://creativecommons.org/licenses/by/4.0/)
 

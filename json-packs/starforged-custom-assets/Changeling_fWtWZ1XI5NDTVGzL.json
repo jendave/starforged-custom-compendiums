@@ -1,0 +1,70 @@
+{
+  "folder": "jfehFh17G4oIGqrY",
+  "name": "Changeling",
+  "type": "asset",
+  "img": "modules/starforged-custom-oracles/assets/two-shadows.svg",
+  "system": {
+    "requirement": "",
+    "category": "Path",
+    "color": "#3f7faa",
+    "fields": [],
+    "abilities": [
+      {
+        "description": "<p>When you take a known human or humanlike form, roll +shadow. On a strong hit, the glamour is nearly identical to the original; if you make a move relying on their reputation or relationships, you may preset your action die to 6. On a weak hit, subtle inaccuracies remain; preset the die to 5. On a miss, some aspect of the form is plainly inaccurate; you may take the weak hit benefit, but a miss while using the form immediately exposes the glamour with dramatic repercussions.\n</p>",
+        "enabled": true,
+        "hasClock": false,
+        "clockMax": 8,
+        "clockTicks": 0
+      },
+      {
+        "description": "<p>As above, and if you take a form you’ve worn before, reroll any dice as you create the glamour and take +2 momentum on a hit.</p>",
+        "enabled": false,
+        "hasClock": false,
+        "clockMax": 4,
+        "clockTicks": 0
+      },
+      {
+        "description": "<p>When you use the form to make a move and roll a match, you uncover a surprising facet of their identity or relationships. Mark 1 tick on your quests or bonds legacy track.</p>",
+        "enabled": false,
+        "hasClock": false,
+        "clockMax": 4,
+        "clockTicks": 0
+      }
+    ],
+    "track": {
+      "enabled": false,
+      "name": "Health",
+      "current": 0,
+      "max": 5,
+      "value": 5,
+      "min": 0
+    },
+    "exclusiveOptions": [],
+    "conditions": [],
+    "description": ""
+  },
+  "effects": [],
+  "flags": {
+    "foundry-ironsworn": {
+      "edit-mode": false
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "foundry-ironsworn",
+    "systemVersion": "1.28.2",
+    "createdTime": 1791829444150,
+    "modifiedTime": 1791829752567,
+    "lastModifiedBy": "OX4yvkc0FcRTWOpP"
+  },
+  "ownership": {
+    "default": 0,
+    "OX4yvkc0FcRTWOpP": 3
+  },
+  "_id": "fWtWZ1XI5NDTVGzL",
+  "sort": 0,
+  "_key": "!items!fWtWZ1XI5NDTVGzL"
+}
