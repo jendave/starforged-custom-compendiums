@@ -33,6 +33,9 @@ export class FactionOracleSource {
     /** The pack holding these oracles, as `<module or system id>.<pack name>`. */
     static PACK = "";
 
+    /** The module that has to be active for these oracles to exist, or `null` where the system supplies them. */
+    static MODULE = null;
+
     /** Datasworn ids of every oracle this set can roll, keyed by the name this module uses for it. */
     static ORACLES = {};
 

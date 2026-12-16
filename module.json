@@ -16,7 +16,8 @@
     }
   ],
   "esmodules": [
-    "./esmodules/faction.js"
+    "./esmodules/faction.js",
+    "./esmodules/location-planets.js"
   ],
   "styles": [
     "./styles/faction.css"
@@ -92,7 +93,13 @@
   "readme": "https://raw.githubusercontent.com/jendave/starforged-custom-compendiums/main/README.md",
   "bugs": "https://github.com/jendave/starforged-custom-compendiums/issues",
   "relationships": {
-    "systems": [],
+    "systems": [
+      {
+        "id": "foundry-ironsworn",
+        "type": "system",
+        "manifest": "https://github.com/ben/foundry-ironsworn/releases/latest/download/system.json"
+      }
+    ],
     "recommends": [
       {
         "id": "augmented-reality-foundry",

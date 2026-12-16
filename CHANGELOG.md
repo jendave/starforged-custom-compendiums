@@ -2,6 +2,26 @@
 
 [Starforged Custom Compendiums](https://foundryvtt.com/packages/starforged-custom-oracles)
 
+## [4.0.0](https://github.com/jendave/starforged-custom-compendiums/blob/main/CHANGELOG.md) (2026-12-16)
+
+* The module now requires the Ironsworn & Starforged system, so the Faction Actor type no longer appears in worlds using other systems.
+* Updated the macros so they no longer log deprecation warnings in Foundry v13 and v14.
+  * The Action Roll, Progress Roll, Better + Moons, Settlement Details and Settlement Weather dialogs use the v13 dialog framework. Closing a dialog without choosing now rolls nothing.
+  * Fixed the Action Roll chat heading.
+* A Starsmith faction whose module has been turned off rolls from the Starforged oracles instead of logging warnings.
+* Removed a console message logged on every world load.
+* Fixed incorrect ranges in nine oracle tables, and the dice formula of The Panic Table - Panic Effect.
+* Fixed the Opportunity in the District oracle, which had no dice formula.
+* Fixed links to the Frozen Cavern, Icereach, Shadowfen, Tanglewood and Wild delve domains and themes.
+* Fixed 92 broken asset links in the Ironsworn 1.5-ish E Assets journal, and removed 16 links to assets it does not include.
+* Added the Ironforged V1 Leader path asset.
+* Added the Exotic Planets by mjatthijs, and the Dust Ring and Exotic Worlds from Better + Moons by ellie-valkyrie, to the planet types on the Location sheet, with their own oracles, and the Exploration Oracle Arrays by Castelviator to every planet type while the Starsmith module is active. Turn it on with the new "Add planets to Location dialog" game setting, which is off by default. The arrays have their own "Add Exploration Oracle Arrays to Location dialog" setting, off by default. Requires a version of the Ironsworn & Starforged system with location sheet extensions; older versions are unaffected.
+  * The new types are listed under `Exotic Planets` and `Better + Moons` headings after the Starforged types, and their names are in `lang/en.json`.
+* Added the Overcome Destruction move by Iceyman.
+* Removed the journal pages linking to the Impacts and Combat Position macros, which moved to the Ironsworn Impacts module.
+* Removed stray double spaces from oracle results.
+* Added validation of the compendium sources and macros to the build, unit tests and CI.
+
 ## [3.2.4](https://github.com/jendave/starforged-custom-compendiums/blob/main/CHANGELOG.md) (2026-10-12)
 
 * Added [Changeling path asset](https://discord.com/channels/437120373436186625/470610624842301441/1559213641398616094) by Shawn Tomkin and Aven.

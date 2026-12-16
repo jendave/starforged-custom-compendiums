@@ -10,15 +10,23 @@
     "SETTINGS": {
       "FactionActor": {
         "Name": "Faction Actors",
-        "Hint": "Add a Faction button to the Create Actor dialog to create factions from the Starforged oracles. Disabling this may cause Faction Actors to be unopenable."
+        "Hint": "Add a Faction button to the Create Actor dialog to create factions from the Starforged oracles. Turning off all three Faction buttons leaves existing Faction Actors without their Faction sheet."
       },
       "FactionStarsmithActor": {
         "Name": "Faction (Starsmith) Actors",
-        "Hint": "Add a Faction button to the Create Actor dialog to create factions from the Starsmith  oracles. The Starsmith module must be installed and enabled to use this button."
+        "Hint": "Add a Faction button to the Create Actor dialog to create factions from the Starsmith oracles. The Starsmith module must be installed and enabled to use this button."
       },
       "FactionSunderedIslesActor": {
         "Name": "Faction (Sundered Isles) Actors",
-        "Hint": "Add a Faction button to the Create Actor dialog to create factions from the Sundered Isles  oracles. The Sundered Isles ruleset must be enabled to use this button."
+        "Hint": "Add a Faction button to the Create Actor dialog to create factions from the Sundered Isles oracles. The Sundered Isles ruleset must be enabled to use this button."
+      },
+      "LocationPlanets": {
+        "Name": "Add planets to Location dialog",
+        "Hint": "Add the Exotic Planets by mjatthijs, and the Dust Ring and Exotic Worlds from Better + Moons, to the planet types of Location actors, each with its own oracles. With the Starsmith module active, every planet type also gets the Exploration Oracle Arrays by Castelviator. Requires a version of the Ironsworn & Starforged system with location sheet extensions."
+      },
+      "LocationArrays": {
+        "Name": "Add Exploration Oracle Arrays to Location dialog",
+        "Hint": "With \"Add planets to Location dialog\" on, add the Exploration Oracle Arrays by Castelviator (Feature, Peril and Opportunity) to every planet type that has them. Their results are links to other oracles, mostly from Starsmith."
       }
     },
     "FACTION": {
@@ -80,6 +88,22 @@
         "empire_vulnerabilities": "Vulnerabilities",
         "cursed_role": "Cursed Role",
         "cursed_aspects": "Cursed Aspects"
+      }
+    },
+    "LOCATION": {
+      "GROUP": {
+        "ExoticPlanets": "Exotic Planets",
+        "BetterMoons": "Better + Moons"
+      },
+      "TYPE": {
+        "exotic-crystal": "Crystal Planet",
+        "exotic-rogue": "Rogue Planet",
+        "exotic-living": "Living Planet",
+        "exotic-metallic": "Metallic Planet",
+        "exotic-artificial": "Artificial Planet",
+        "exotic-extradimensional": "Extradimensional Planet",
+        "better-moons-dust-ring": "Dust Ring World",
+        "better-moons-exotic": "Exotic World"
       }
     }
   }

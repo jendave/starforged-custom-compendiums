@@ -41,6 +41,4 @@ Hooks.once("init", () => {
         label: "SFCC.FACTION.Sheet",
         makeDefault: true
     });
-
-    console.log(`${MODULE_ID} | Registered the "${FACTION_TYPE}" Actor subtype`);
 });

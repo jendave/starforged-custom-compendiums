@@ -8,6 +8,7 @@
  * the set and the draw picks one of them.
  */
 
+import { STARSMITH_ID } from "./constants.js";
 import { FactionOracles } from "./faction-oracles.js";
 import { FactionOracleSource } from "./faction-source.js";
 
@@ -15,7 +16,10 @@ const DSID = "oracle_rollable:starforged/faction";
 
 export class FactionStarsmithOracles extends FactionOracleSource {
     /** @override */
-    static PACK = "starsmith-expanded-oracles.starsmithexpandedoracles";
+    static PACK = `${STARSMITH_ID}.starsmithexpandedoracles`;
+
+    /** @override */
+    static MODULE = STARSMITH_ID;
 
     /** @override */
     static ORACLES = {

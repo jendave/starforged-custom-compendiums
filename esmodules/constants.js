@@ -33,3 +33,9 @@ export const FACTION_SETTING = "factionActor";
 export const FACTION_STARSMITH_SETTING = "factionStarsmithActor";
 
 export const FACTION_SUNDERED_ISLES_SETTING = "factionSunderedIslesActor";
+
+/** The world setting that adds this module's planet types and oracles to the location sheet. */
+export const LOCATION_PLANETS_SETTING = "locationPlanets";
+
+/** The world setting that adds the Castelviator Exploration Oracle Arrays to planet locations, with Starsmith. */
+export const LOCATION_ARRAYS_SETTING = "locationArrays";

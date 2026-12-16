@@ -71,7 +71,7 @@ https://github.com/jendave/starforged-custom-compendiums/releases/latest/downloa
 
 #### Build Starting Sector Macro
 
-* Use the [starting sector generation macro](https://github.com/jendave/starforged-custom-compendiums/blob/main/src/macros/jendave/build-starting-sector.js) to generate an entire starting sector with settlements, planets, stars, passages and a connection. Look for it in the `Starforge Custom Macros` Compendium under `Macros by jendave`.
+* Use the [starting sector generation macro](https://github.com/jendave/starforged-custom-compendiums/blob/main/json-packs/starforged-custom-macros/Build_Starting_Sector_6wMFhC0fipRqNsaf.json) to generate an entire starting sector with settlements, planets, stars, passages and a connection. Look for it in the `Starforge Custom Macros` Compendium under `Macros by jendave`.
 * For full functionality, install and activate the following modules:
   * [Token Attacher](https://foundryvtt.com/packages/token-attacher) - for attaching planets to settlements.
   * [JB2A - Jules&Ben's Animated Assets](https://foundryvtt.com/packages/JB2A_DnD5e) - for creating passages between settlements.
@@ -95,17 +95,35 @@ https://github.com/jendave/starforged-custom-compendiums/releases/latest/downloa
 
   ![Faction Sheet](https://github.com/jendave/starforged-custom-compendiums/blob/main/docs/custom-factions.jpg?raw=true)
 
+#### Exotic Planets on the Location Sheet
+
+* Turn this on with the `Add planets to Location dialog` game setting (Game Settings → Configure Settings → Starforged Custom Compendiums). It is off by default, so the module's compendiums can be used without changing the system's planet list. Changing it reloads the world.
+* The [Exotic Planets](https://mjatthijs.itch.io/exoticplanetoracles) by mjatthijs appear in the planet type list of a Planet location: Artificial, Crystal, Extradimensional, Living, Metallic and Rogue Planets, listed under an `Exotic Planets` heading after the Starforged types.
+  * Choosing one shows its own Atmosphere, Observed from Space, Settlements, Life and Planetside Feature oracles, and First Look and the random name button use them too. The Peril and Opportunity oracles stay as they are.
+  * The Dust Ring World and Exotic World from [Better + Moons](https://ellie-valkyrie.itch.io/sfbm) by ellie-valkyrie also appear, under a `Better + Moons` heading, with their own Atmosphere, Feature, Peril and Opportunity oracles (Dust Ring) or Descriptor and Feature oracles (Exotic). They have no name tables, so they have no random name button.
+  * The random planet type button never rolls these types: exotic planets are meant to be rare. Pick one from the list when the fiction calls for it.
+  * With the [Starsmith Expanded Oracles](https://foundryvtt.com/packages/starsmith-expanded-oracles) module active, every planet type, Starforged and exotic, also gets the [Exploration Oracle Arrays](https://castelviator.itch.io/exploration-oracle-arrays) by Castelviator: Feature, Peril and Opportunity array buttons. An array rolls a link to another oracle, which you click to roll. Turn these on with the `Add Exploration Oracle Arrays to Location dialog` game setting, which is off by default and only shown while Starsmith is active.
+  * Requires a version of the Ironsworn & Starforged system with location sheet extensions. With older versions the list is unchanged.
+
 #### Impacts & Combat Positions
 
 >The Impacts & Combat Positions macros and configurations have been removed. Please use the [Ironsworn Impacts](https://foundryvtt.com/packages/ironsworn-impacts) module instead.
 
 ### Dependencies
 
+* Requires the [Ironsworn & Starforged](https://foundryvtt.com/packages/foundry-ironsworn) game system. The module cannot be enabled in worlds using another system.
 * The oracle arrays depend on the oracles in the following FoundryVTT modules in addition to the [Starforged Oracles](https://foundryvtt.com/packages/foundry-ironsworn).
   * [Ironsworn and Ironsworn: Delve](https://foundryvtt.com/packages/foundry-ironsworn)
   * [Ironsmith Expanded Oracles for Ironsworn](https://foundryvtt.com/packages/ironsmith-expanded-oracles)
   * [Starsmith Expanded Oracles for Ironsworn: Starforged](https://foundryvtt.com/packages/starsmith-expanded-oracles)
   * [Augmented Reality Cyberpunk City Kit](https://foundryvtt.com/packages/augmented-reality-foundry)
+
+## Development
+
+* `npm test` runs the unit tests (Vitest).
+* `npm run validate` checks the manifest, the compendium sources, roll table ranges, links between documents and the macros. Links into foundry-ironsworn, Starsmith and Ironsmith are checked when those projects are checked out alongside this one.
+* `npm run build` validates, then assembles the module under `dist/` and compiles `json-packs/` into `dist/packs/`. Close Foundry first if it has the packs open.
+* `npm run check` runs the tests and the build, as CI does.
 
 ## Contact
 

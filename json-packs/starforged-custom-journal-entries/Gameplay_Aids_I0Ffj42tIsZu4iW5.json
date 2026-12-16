@@ -627,45 +627,6 @@
       "_key": "!journal.pages!I0Ffj42tIsZu4iW5.XNitxnaEqJeBZZWn"
     },
     {
-      "sort": 1500000,
-      "name": "Token Mods",
-      "type": "text",
-      "_id": "Y3QTaicNWR2FPJdj",
-      "system": {},
-      "title": {
-        "show": true,
-        "level": 1
-      },
-      "image": {},
-      "text": {
-        "format": 1,
-        "content": "<h2>Resources by jendave</h2><p>@UUID[Compendium.starforged-custom-oracles.starforgedcustomjournalentries.JournalEntry.Zp5wKCfs4hcOoLAD]{Impacts &amp; Combat Positions Configuration}</p>"
-      },
-      "video": {
-        "controls": true,
-        "volume": 0.5
-      },
-      "src": null,
-      "category": null,
-      "ownership": {
-        "default": -1,
-        "mUpfxOkiDn7bBAUT": 3
-      },
-      "flags": {},
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.351",
-        "systemId": "foundry-ironsworn",
-        "systemVersion": "1.25.6",
-        "createdTime": 1765155608587,
-        "modifiedTime": 1765161771606,
-        "lastModifiedBy": "mUpfxOkiDn7bBAUT"
-      },
-      "_key": "!journal.pages!I0Ffj42tIsZu4iW5.Y3QTaicNWR2FPJdj"
-    },
-    {
       "sort": 306250,
       "name": "Factions",
       "type": "text",

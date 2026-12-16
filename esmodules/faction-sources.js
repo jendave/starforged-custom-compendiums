@@ -23,11 +23,13 @@ export const DEFAULT_SOURCE = "starforged";
 /**
  * The oracle set a faction rolls from.
  * @param {string} key   A key of {@link FACTION_SOURCES}.
- * @returns {typeof FactionOracles} The rulebook's set where the key is unknown, which is what a faction from a
- *                                 supplement that has since been removed falls back to.
+ * @returns {typeof FactionOracles} The rulebook's set where the key is unknown or the set's module is not active,
+ *                                 which is what a faction from a supplement that has since been removed falls back to.
  */
 export function factionSource(key) {
-    return FACTION_SOURCES[key] ?? FACTION_SOURCES[DEFAULT_SOURCE];
+    const source = FACTION_SOURCES[key];
+    if (!source || (source.MODULE && !game.modules.get(source.MODULE)?.active)) return FACTION_SOURCES[DEFAULT_SOURCE];
+    return source;
 }
 
 /**
