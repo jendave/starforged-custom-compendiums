@@ -23,8 +23,7 @@
       "src": null,
       "category": null,
       "ownership": {
-        "default": -1,
-        "MmM06BuCrG9h1GLg": 3
+        "default": -1
       },
       "flags": {},
       "_stats": {
@@ -34,7 +33,7 @@
         "coreVersion": "13.351",
         "systemId": "foundry-ironsworn",
         "systemVersion": "1.26.0",
-        "lastModifiedBy": "MmM06BuCrG9h1GLg",
+        "lastModifiedBy": null,
         "modifiedTime": 1774602163424
       },
       "_key": "!journal.pages!tW0JTh9CVnxFerc9.5aGv1HuhGIHoyfZC"
@@ -43,8 +42,7 @@
   "folder": "5ugGm7ATxKj3OPeb",
   "categories": [],
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "flags": {},
   "_stats": {
@@ -56,7 +54,7 @@
     "systemVersion": "1.26.0",
     "createdTime": 1774597270629,
     "modifiedTime": 1774597270674,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg"
+    "lastModifiedBy": null
   },
   "_id": "tW0JTh9CVnxFerc9",
   "sort": 200000,

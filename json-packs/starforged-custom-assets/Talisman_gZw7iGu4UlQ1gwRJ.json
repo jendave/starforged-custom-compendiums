@@ -45,9 +45,7 @@
   "img": "modules/starforged-custom-oracles/assets/tribal-pendant.svg",
   "effects": [],
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3,
-    "SniXtKGZgRZMhSUB": 3
+    "default": 0
   },
   "flags": {
     "foundry-ironsworn": {
@@ -64,7 +62,7 @@
     "systemVersion": "1.25.4",
     "createdTime": 1760031137251,
     "modifiedTime": 1760031137304,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": {
       "worldId": "starforged-development",
       "uuid": null,

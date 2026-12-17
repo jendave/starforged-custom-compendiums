@@ -169,8 +169,7 @@
   "displayRoll": true,
   "sort": 0,
   "ownership": {
-    "default": 0,
-    "S0d41AhaDywX0Vut": 3
+    "default": 0
   },
   "flags": {},
   "_stats": {
@@ -179,7 +178,7 @@
     "coreVersion": "13.350",
     "createdTime": 1707710193310,
     "modifiedTime": 1733897975536,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null

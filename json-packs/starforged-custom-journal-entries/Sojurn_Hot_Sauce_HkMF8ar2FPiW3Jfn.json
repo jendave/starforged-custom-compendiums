@@ -24,8 +24,7 @@
       },
       "src": null,
       "ownership": {
-        "default": -1,
-        "MmM06BuCrG9h1GLg": 3
+        "default": -1
       },
       "flags": {},
       "_stats": {
@@ -36,7 +35,7 @@
         "systemVersion": "1.25.4",
         "createdTime": 1758060902796,
         "modifiedTime": 1758060915654,
-        "lastModifiedBy": "MmM06BuCrG9h1GLg",
+        "lastModifiedBy": null,
         "exportSource": null
       },
       "category": null,
@@ -63,8 +62,7 @@
       },
       "src": null,
       "ownership": {
-        "default": -1,
-        "MmM06BuCrG9h1GLg": 3
+        "default": -1
       },
       "flags": {},
       "_stats": {
@@ -75,7 +73,7 @@
         "systemVersion": "1.25.4",
         "createdTime": 1758060919765,
         "modifiedTime": 1758060926768,
-        "lastModifiedBy": "MmM06BuCrG9h1GLg",
+        "lastModifiedBy": null,
         "exportSource": null
       },
       "category": null,
@@ -84,8 +82,7 @@
   ],
   "sort": 0,
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "flags": {},
   "_stats": {
@@ -96,7 +93,7 @@
     "systemVersion": "1.25.4",
     "createdTime": 1758060898431,
     "modifiedTime": 1758060898431,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "categories": [],

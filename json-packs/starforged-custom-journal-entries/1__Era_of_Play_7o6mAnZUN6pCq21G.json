@@ -24,8 +24,7 @@
       "src": null,
       "category": null,
       "ownership": {
-        "default": -1,
-        "MmM06BuCrG9h1GLg": 3
+        "default": -1
       },
       "flags": {},
       "_stats": {
@@ -37,7 +36,7 @@
         "systemVersion": "1.28.2",
         "createdTime": 1788816412266,
         "modifiedTime": 1788816412266,
-        "lastModifiedBy": "MmM06BuCrG9h1GLg"
+        "lastModifiedBy": null
       },
       "_key": "!journal.pages!7o6mAnZUN6pCq21G.fa41ybkvgO382sOT"
     },
@@ -63,8 +62,7 @@
       "src": null,
       "category": null,
       "ownership": {
-        "default": -1,
-        "MmM06BuCrG9h1GLg": 3
+        "default": -1
       },
       "flags": {},
       "_stats": {
@@ -76,7 +74,7 @@
         "systemVersion": "1.28.2",
         "createdTime": 1788816412266,
         "modifiedTime": 1788816412266,
-        "lastModifiedBy": "MmM06BuCrG9h1GLg"
+        "lastModifiedBy": null
       },
       "_key": "!journal.pages!7o6mAnZUN6pCq21G.HN222cS720SQJZI0"
     },
@@ -102,8 +100,7 @@
       "src": null,
       "category": null,
       "ownership": {
-        "default": -1,
-        "MmM06BuCrG9h1GLg": 3
+        "default": -1
       },
       "flags": {},
       "_stats": {
@@ -115,7 +112,7 @@
         "systemVersion": "1.28.2",
         "createdTime": 1788816412266,
         "modifiedTime": 1788816412266,
-        "lastModifiedBy": "MmM06BuCrG9h1GLg"
+        "lastModifiedBy": null
       },
       "_key": "!journal.pages!7o6mAnZUN6pCq21G.eSYdbucyUoFJtsLp"
     }
@@ -124,8 +121,7 @@
   "categories": [],
   "sort": 200000,
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "flags": {},
   "_stats": {
@@ -137,7 +133,7 @@
     "systemVersion": "1.28.2",
     "createdTime": 1788816412266,
     "modifiedTime": 1789176952505,
-    "lastModifiedBy": "OX4yvkc0FcRTWOpP"
+    "lastModifiedBy": null
   },
   "_key": "!journal!7o6mAnZUN6pCq21G"
 }

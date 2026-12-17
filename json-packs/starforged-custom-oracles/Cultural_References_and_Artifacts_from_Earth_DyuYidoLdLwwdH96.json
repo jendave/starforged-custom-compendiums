@@ -667,7 +667,7 @@
     "coreVersion": "13.350",
     "createdTime": 1696062332337,
     "modifiedTime": 1696065115861,
-    "lastModifiedBy": "mrx6ioSDzeIA0D08",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null
@@ -675,8 +675,7 @@
   "_id": "DyuYidoLdLwwdH96",
   "sort": 100000,
   "ownership": {
-    "default": 0,
-    "mrx6ioSDzeIA0D08": 3
+    "default": 0
   },
   "_key": "!tables!DyuYidoLdLwwdH96"
 }

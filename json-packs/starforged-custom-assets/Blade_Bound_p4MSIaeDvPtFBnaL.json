@@ -50,8 +50,7 @@
   "img": "modules/starforged-custom-oracles/assets/rune-sword.svg",
   "effects": [],
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "flags": {
     "foundry-ironsworn": {
@@ -68,7 +67,7 @@
     "systemVersion": "1.25.4",
     "createdTime": 1759821596772,
     "modifiedTime": 1759825017817,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": {
       "worldId": "starforged-development",
       "uuid": null,

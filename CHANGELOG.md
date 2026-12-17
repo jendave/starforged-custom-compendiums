@@ -2,6 +2,10 @@
 
 [Starforged Custom Compendiums](https://foundryvtt.com/packages/starforged-custom-oracles)
 
+## [4.0.1](https://github.com/jendave/starforged-custom-compendiums/blob/main/CHANGELOG.md) (2026-12-17)
+
+* Removed the exporting user's id from the ownership and last-modified fields of every compendium entry. `npm run validate` now rejects them.
+
 ## [4.0.0](https://github.com/jendave/starforged-custom-compendiums/blob/main/CHANGELOG.md) (2026-12-16)
 
 * The module now requires the Ironsworn & Starforged system, so the Faction Actor type no longer appears in worlds using other systems.

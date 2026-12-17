@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 
 import {
     checkMacro,
+    checkPersonalIds,
     checkTableRanges,
     checkTableResults,
     formatRanges,
@@ -98,6 +99,20 @@ describe("checkMacro", () => {
 
     it("reports a macro that does not parse", () => {
         expect(checkMacro("const = 1")[0]).toMatch(/does not parse/);
+    });
+});
+
+describe("checkPersonalIds", () => {
+    it("accepts a document owned by default only, with no last editor", () => {
+        expect(checkPersonalIds({ ownership: { default: 0 }, _stats: { lastModifiedBy: null } })).toEqual([]);
+    });
+
+    it("reports user ids in the document and its embedded documents", () => {
+        const doc = { ownership: { default: 0, abc: 3 }, results: [{ _id: "r1", _stats: { lastModifiedBy: "abc" } }] };
+        expect(checkPersonalIds(doc)).toEqual([
+            'document ownership names user abc; keep only "default"',
+            "result r1 _stats.lastModifiedBy is abc"
+        ]);
     });
 });
 

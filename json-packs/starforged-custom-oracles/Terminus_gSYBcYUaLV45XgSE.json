@@ -141,8 +141,7 @@
   "replacement": true,
   "displayRoll": true,
   "ownership": {
-    "default": 0,
-    "mrx6ioSDzeIA0D08": 3
+    "default": 0
   },
   "flags": {},
   "_stats": {
@@ -151,7 +150,7 @@
     "coreVersion": "13.350",
     "createdTime": 1703288326694,
     "modifiedTime": 1703293929751,
-    "lastModifiedBy": "mrx6ioSDzeIA0D08",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null

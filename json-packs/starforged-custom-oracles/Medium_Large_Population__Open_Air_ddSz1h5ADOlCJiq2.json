@@ -1313,8 +1313,7 @@
   "folder": "bhDJFGqbluyA1hhN",
   "sort": 150000,
   "ownership": {
-    "default": 0,
-    "mrx6ioSDzeIA0D08": 3
+    "default": 0
   },
   "flags": {
     "core": {}
@@ -1325,7 +1324,7 @@
     "coreVersion": "13.350",
     "createdTime": 1697099486882,
     "modifiedTime": 1697243633168,
-    "lastModifiedBy": "mrx6ioSDzeIA0D08",
+    "lastModifiedBy": null,
     "compendiumSource": "RollTable.ddSz1h5ADOlCJiq2",
     "duplicateSource": null,
     "exportSource": null

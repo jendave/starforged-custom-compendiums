@@ -50,8 +50,7 @@
   "img": "modules/starforged-custom-oracles/assets/star-medal.svg",
   "effects": [],
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "flags": {
     "foundry-ironsworn": {
@@ -68,7 +67,7 @@
     "systemVersion": "1.25.4",
     "createdTime": 1757906574731,
     "modifiedTime": 1759881129403,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "_id": "CxavXNNr1Qw1Z6TV",

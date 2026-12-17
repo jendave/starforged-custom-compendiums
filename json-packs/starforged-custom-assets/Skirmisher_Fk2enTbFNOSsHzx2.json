@@ -45,9 +45,7 @@
   "img": "modules/starforged-custom-oracles/assets/spears.svg",
   "effects": [],
   "ownership": {
-    "default": 0,
-    "SniXtKGZgRZMhSUB": 3,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "flags": {
     "foundry-ironsworn": {
@@ -64,7 +62,7 @@
     "systemVersion": "1.25.4",
     "createdTime": 1757906149574,
     "modifiedTime": 1759537415262,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "_id": "Fk2enTbFNOSsHzx2",

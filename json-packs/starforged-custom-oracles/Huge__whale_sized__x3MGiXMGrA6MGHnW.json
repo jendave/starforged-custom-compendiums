@@ -113,8 +113,7 @@
   "replacement": true,
   "displayRoll": true,
   "ownership": {
-    "default": 0,
-    "S0d41AhaDywX0Vut": 3
+    "default": 0
   },
   "flags": {
     "core": {}
@@ -125,7 +124,7 @@
     "coreVersion": "13.350",
     "createdTime": 1714155602803,
     "modifiedTime": 1714176897950,
-    "lastModifiedBy": "S0d41AhaDywX0Vut",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null

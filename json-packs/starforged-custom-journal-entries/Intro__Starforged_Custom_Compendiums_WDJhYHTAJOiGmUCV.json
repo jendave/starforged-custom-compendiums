@@ -23,8 +23,7 @@
       },
       "src": null,
       "ownership": {
-        "default": -1,
-        "MmM06BuCrG9h1GLg": 3
+        "default": -1
       },
       "flags": {},
       "_stats": {
@@ -35,7 +34,7 @@
         "systemVersion": "1.25.4",
         "createdTime": 1756514559678,
         "modifiedTime": 1760216382597,
-        "lastModifiedBy": "MmM06BuCrG9h1GLg",
+        "lastModifiedBy": null,
         "exportSource": null
       },
       "category": null,
@@ -63,8 +62,7 @@
       "src": null,
       "category": null,
       "ownership": {
-        "default": -1,
-        "MmM06BuCrG9h1GLg": 3
+        "default": -1
       },
       "flags": {},
       "_stats": {
@@ -76,7 +74,7 @@
         "systemVersion": "1.25.5",
         "createdTime": 1763266484547,
         "modifiedTime": 1763268971330,
-        "lastModifiedBy": "9KIDo1LUESAsFoi6"
+        "lastModifiedBy": null
       },
       "_key": "!journal.pages!WDJhYHTAJOiGmUCV.exV605erTQNubZhK"
     },
@@ -102,8 +100,7 @@
       "src": null,
       "category": null,
       "ownership": {
-        "default": -1,
-        "MmM06BuCrG9h1GLg": 3
+        "default": -1
       },
       "flags": {},
       "_stats": {
@@ -115,7 +112,7 @@
         "systemVersion": "1.25.5",
         "createdTime": 1763266547336,
         "modifiedTime": 1763266589535,
-        "lastModifiedBy": "MmM06BuCrG9h1GLg"
+        "lastModifiedBy": null
       },
       "_key": "!journal.pages!WDJhYHTAJOiGmUCV.el9Guipg8jQwcPKn"
     }
@@ -123,8 +120,7 @@
   "folder": null,
   "sort": 0,
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "flags": {},
   "_stats": {
@@ -135,7 +131,7 @@
     "systemVersion": "1.25.4",
     "createdTime": 1756514492853,
     "modifiedTime": 1756514492853,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "categories": [],

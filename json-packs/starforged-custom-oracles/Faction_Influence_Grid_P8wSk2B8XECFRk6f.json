@@ -23,7 +23,7 @@
         "coreVersion": "13.351",
         "systemId": "foundry-ironsworn",
         "systemVersion": "1.26.0",
-        "lastModifiedBy": "MmM06BuCrG9h1GLg",
+        "lastModifiedBy": null,
         "modifiedTime": 1774602312114
       },
       "documentUuid": null,
@@ -49,7 +49,7 @@
         "coreVersion": "13.351",
         "systemId": "foundry-ironsworn",
         "systemVersion": "1.26.0",
-        "lastModifiedBy": "MmM06BuCrG9h1GLg",
+        "lastModifiedBy": null,
         "modifiedTime": 1774602325030
       },
       "documentUuid": null,
@@ -75,7 +75,7 @@
         "coreVersion": "13.351",
         "systemId": "foundry-ironsworn",
         "systemVersion": "1.26.0",
-        "lastModifiedBy": "MmM06BuCrG9h1GLg",
+        "lastModifiedBy": null,
         "modifiedTime": 1774602332787
       },
       "documentUuid": null,
@@ -101,7 +101,7 @@
         "coreVersion": "13.351",
         "systemId": "foundry-ironsworn",
         "systemVersion": "1.26.0",
-        "lastModifiedBy": "MmM06BuCrG9h1GLg",
+        "lastModifiedBy": null,
         "modifiedTime": 1774602343784
       },
       "documentUuid": null,
@@ -127,7 +127,7 @@
         "coreVersion": "13.351",
         "systemId": "foundry-ironsworn",
         "systemVersion": "1.26.0",
-        "lastModifiedBy": "MmM06BuCrG9h1GLg",
+        "lastModifiedBy": null,
         "modifiedTime": 1774602351550
       },
       "documentUuid": null,
@@ -153,7 +153,7 @@
         "coreVersion": "13.351",
         "systemId": "foundry-ironsworn",
         "systemVersion": "1.26.0",
-        "lastModifiedBy": "MmM06BuCrG9h1GLg",
+        "lastModifiedBy": null,
         "modifiedTime": 1774602358598
       },
       "documentUuid": null,
@@ -179,7 +179,7 @@
         "coreVersion": "13.351",
         "systemId": "foundry-ironsworn",
         "systemVersion": "1.26.0",
-        "lastModifiedBy": "MmM06BuCrG9h1GLg",
+        "lastModifiedBy": null,
         "modifiedTime": 1774602366080
       },
       "documentUuid": null,
@@ -205,7 +205,7 @@
         "coreVersion": "13.351",
         "systemId": "foundry-ironsworn",
         "systemVersion": "1.26.0",
-        "lastModifiedBy": "MmM06BuCrG9h1GLg",
+        "lastModifiedBy": null,
         "modifiedTime": 1774602373676
       },
       "documentUuid": null,
@@ -231,7 +231,7 @@
         "coreVersion": "13.351",
         "systemId": "foundry-ironsworn",
         "systemVersion": "1.26.0",
-        "lastModifiedBy": "MmM06BuCrG9h1GLg",
+        "lastModifiedBy": null,
         "modifiedTime": 1774602379907
       },
       "documentUuid": null,
@@ -242,8 +242,7 @@
   "displayRoll": true,
   "folder": "uVy9CQJ5MR1Higiy",
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "flags": {},
   "_stats": {
@@ -255,7 +254,7 @@
     "systemVersion": "1.26.0",
     "createdTime": 1774600709451,
     "modifiedTime": 1774600709451,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg"
+    "lastModifiedBy": null
   },
   "formula": "1d100",
   "_id": "P8wSk2B8XECFRk6f",

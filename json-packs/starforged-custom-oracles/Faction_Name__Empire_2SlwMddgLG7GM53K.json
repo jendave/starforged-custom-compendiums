@@ -135,8 +135,7 @@
   "displayRoll": true,
   "sort": 0,
   "ownership": {
-    "default": 0,
-    "OX4yvkc0FcRTWOpP": 3
+    "default": 0
   },
   "flags": {},
   "_stats": {
@@ -148,7 +147,7 @@
     "systemVersion": "1.28.1",
     "createdTime": 1787356618160,
     "modifiedTime": 1787384897517,
-    "lastModifiedBy": "OX4yvkc0FcRTWOpP"
+    "lastModifiedBy": null
   },
   "formula": "1d10",
   "_key": "!tables!2SlwMddgLG7GM53K"

@@ -920,8 +920,7 @@
   "replacement": true,
   "displayRoll": true,
   "ownership": {
-    "default": 0,
-    "SniXtKGZgRZMhSUB": 3
+    "default": 0
   },
   "flags": {},
   "_stats": {
@@ -932,7 +931,7 @@
     "systemVersion": "1.24.3",
     "createdTime": 1727721074874,
     "modifiedTime": 1727740252006,
-    "lastModifiedBy": "wGj59hhDk96w0vMO",
+    "lastModifiedBy": null,
     "exportSource": {
       "worldId": "test2",
       "uuid": null,

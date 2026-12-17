@@ -24,8 +24,7 @@
       },
       "src": null,
       "ownership": {
-        "default": -1,
-        "MmM06BuCrG9h1GLg": 3
+        "default": -1
       },
       "flags": {},
       "_stats": {
@@ -36,7 +35,7 @@
         "systemVersion": "1.25.4",
         "createdTime": 1758059308577,
         "modifiedTime": 1758059346879,
-        "lastModifiedBy": "MmM06BuCrG9h1GLg",
+        "lastModifiedBy": null,
         "exportSource": null
       },
       "category": null,
@@ -45,8 +44,7 @@
   ],
   "sort": 0,
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "flags": {},
   "_stats": {
@@ -57,7 +55,7 @@
     "systemVersion": "1.25.4",
     "createdTime": 1758059300816,
     "modifiedTime": 1758059303782,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "categories": [],

@@ -58,8 +58,7 @@
   "img": "modules/starforged-custom-oracles/assets/wind-slap.svg",
   "effects": [],
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "flags": {
     "foundry-ironsworn": {
@@ -76,7 +75,7 @@
     "systemVersion": "1.25.4",
     "createdTime": 1760031143056,
     "modifiedTime": 1760031143056,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": {
       "worldId": "starforged-development",
       "uuid": null,

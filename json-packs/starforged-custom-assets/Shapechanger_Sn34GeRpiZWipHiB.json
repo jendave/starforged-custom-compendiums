@@ -54,8 +54,7 @@
   "img": "modules/starforged-custom-oracles/assets/werewolf.svg",
   "effects": [],
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "flags": {
     "foundry-ironsworn": {
@@ -71,7 +70,7 @@
     "systemVersion": "1.25.4",
     "createdTime": 1760214051977,
     "modifiedTime": 1760214051977,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": {
       "worldId": "starforged-development",
       "uuid": null,

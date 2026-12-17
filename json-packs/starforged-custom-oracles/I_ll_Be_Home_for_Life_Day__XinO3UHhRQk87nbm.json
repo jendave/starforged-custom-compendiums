@@ -19,7 +19,7 @@
         "systemVersion": null,
         "createdTime": null,
         "modifiedTime": 1774602288855,
-        "lastModifiedBy": "MmM06BuCrG9h1GLg",
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
@@ -688,8 +688,7 @@
   "displayRoll": true,
   "folder": "tzAD5tXjc5eQucuY",
   "ownership": {
-    "default": 0,
-    "mrx6ioSDzeIA0D08": 3
+    "default": 0
   },
   "flags": {
     "core": {}
@@ -700,7 +699,7 @@
     "coreVersion": "13.350",
     "createdTime": 1704357177693,
     "modifiedTime": 1757748594098,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null

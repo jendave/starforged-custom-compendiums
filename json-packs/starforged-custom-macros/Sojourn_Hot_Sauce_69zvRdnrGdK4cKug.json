@@ -9,9 +9,7 @@
   "folder": "TzVEBKAjyO5uRc4c",
   "sort": 100000,
   "ownership": {
-    "default": 0,
-    "mrx6ioSDzeIA0D08": 3,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "flags": {},
   "_stats": {
@@ -22,7 +20,7 @@
     "systemVersion": "1.25.4",
     "createdTime": 1757750833560,
     "modifiedTime": 1757750833560,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "_key": "!macros!69zvRdnrGdK4cKug"

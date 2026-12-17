@@ -165,8 +165,7 @@
   "displayRoll": true,
   "folder": "Q1mplwevCDvVLfd3",
   "ownership": {
-    "default": 0,
-    "mrx6ioSDzeIA0D08": 3
+    "default": 0
   },
   "flags": {
     "core": {}
@@ -177,7 +176,7 @@
     "coreVersion": "13.350",
     "createdTime": 1698523654102,
     "modifiedTime": 1698526366766,
-    "lastModifiedBy": "mrx6ioSDzeIA0D08",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null

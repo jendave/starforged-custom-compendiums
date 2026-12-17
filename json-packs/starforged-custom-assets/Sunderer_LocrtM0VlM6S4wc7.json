@@ -45,9 +45,7 @@
   "img": "modules/starforged-custom-oracles/assets/crossed-axes.svg",
   "effects": [],
   "ownership": {
-    "default": 0,
-    "SniXtKGZgRZMhSUB": 3,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "flags": {
     "foundry-ironsworn": {
@@ -64,7 +62,7 @@
     "systemVersion": "1.25.4",
     "createdTime": 1757906151897,
     "modifiedTime": 1759569711085,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "_id": "LocrtM0VlM6S4wc7",

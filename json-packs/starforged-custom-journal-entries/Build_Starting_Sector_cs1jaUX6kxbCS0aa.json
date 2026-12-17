@@ -25,8 +25,7 @@
       "src": null,
       "category": null,
       "ownership": {
-        "default": -1,
-        "MmM06BuCrG9h1GLg": 3
+        "default": -1
       },
       "flags": {},
       "_stats": {
@@ -38,7 +37,7 @@
         "systemVersion": "1.25.6",
         "createdTime": 1765236854439,
         "modifiedTime": 1765237028062,
-        "lastModifiedBy": "MmM06BuCrG9h1GLg"
+        "lastModifiedBy": null
       },
       "_key": "!journal.pages!cs1jaUX6kxbCS0aa.x2zGW0H7h4EmMKyg"
     }
@@ -46,8 +45,7 @@
   "categories": [],
   "sort": 800000,
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "flags": {},
   "_stats": {
@@ -59,7 +57,7 @@
     "systemVersion": "1.25.6",
     "createdTime": 1765236841575,
     "modifiedTime": 1774597270674,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg"
+    "lastModifiedBy": null
   },
   "_key": "!journal!cs1jaUX6kxbCS0aa"
 }

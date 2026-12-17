@@ -399,8 +399,7 @@
   "displayRoll": true,
   "folder": "t6eBryGidTnGQuii",
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "flags": {},
   "_stats": {
@@ -411,7 +410,7 @@
     "systemVersion": "1.25.3",
     "createdTime": 1755031879530,
     "modifiedTime": 1755031881638,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "_id": "73ym6q3oD3SiYZvA",

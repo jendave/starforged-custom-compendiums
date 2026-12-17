@@ -54,8 +54,7 @@
   "img": "modules/starforged-custom-oracles/assets/shield-bash.svg",
   "effects": [],
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "flags": {
     "foundry-ironsworn": {
@@ -72,7 +71,7 @@
     "systemVersion": "1.25.4",
     "createdTime": 1757906533141,
     "modifiedTime": 1759654027900,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "_id": "qe8m7W1ioeTHFPFR",

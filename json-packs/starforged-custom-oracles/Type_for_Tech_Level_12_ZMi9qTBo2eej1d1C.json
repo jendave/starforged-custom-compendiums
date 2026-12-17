@@ -89,8 +89,7 @@
   "folder": "1ZOc7BsE3qgmGEBY",
   "sort": 112500,
   "ownership": {
-    "default": 0,
-    "mrx6ioSDzeIA0D08": 3
+    "default": 0
   },
   "flags": {
     "core": {}
@@ -101,7 +100,7 @@
     "coreVersion": "13.350",
     "createdTime": 1697087058552,
     "modifiedTime": 1697252945647,
-    "lastModifiedBy": "mrx6ioSDzeIA0D08",
+    "lastModifiedBy": null,
     "compendiumSource": "RollTable.ZMi9qTBo2eej1d1C",
     "duplicateSource": null,
     "exportSource": null

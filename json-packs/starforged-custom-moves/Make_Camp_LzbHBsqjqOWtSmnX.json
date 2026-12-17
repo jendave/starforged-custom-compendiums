@@ -67,8 +67,7 @@
   "folder": "Wb217VKhVnpG9g2q",
   "sort": 100000,
   "ownership": {
-    "default": 0,
-    "SniXtKGZgRZMhSUB": 3
+    "default": 0
   },
   "flags": {
     "foundry-ironsworn": {
@@ -83,7 +82,7 @@
     "systemVersion": "1.25.4",
     "createdTime": 1727729163540,
     "modifiedTime": 1757998201948,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "_key": "!items!LzbHBsqjqOWtSmnX"

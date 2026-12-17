@@ -45,8 +45,7 @@
   "img": "modules/starforged-custom-oracles/assets/musket.svg",
   "effects": [],
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "flags": {
     "foundry-ironsworn": {
@@ -63,7 +62,7 @@
     "systemVersion": "1.25.4",
     "createdTime": 1757906141081,
     "modifiedTime": 1759531141045,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "_id": "dKgruJ7QciFSmSHK",

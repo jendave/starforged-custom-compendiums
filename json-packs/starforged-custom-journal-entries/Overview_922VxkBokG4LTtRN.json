@@ -23,8 +23,7 @@
       },
       "src": null,
       "ownership": {
-        "default": -1,
-        "MmM06BuCrG9h1GLg": 3
+        "default": -1
       },
       "flags": {},
       "_stats": {
@@ -34,7 +33,7 @@
         "coreVersion": "13.351",
         "systemId": "foundry-ironsworn",
         "systemVersion": "1.28.2",
-        "lastModifiedBy": "OX4yvkc0FcRTWOpP",
+        "lastModifiedBy": null,
         "modifiedTime": 1787943120839
       },
       "category": null,
@@ -42,9 +41,7 @@
     }
   ],
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3,
-    "OX4yvkc0FcRTWOpP": 3
+    "default": 0
   },
   "flags": {},
   "_stats": {
@@ -56,7 +53,7 @@
     "systemVersion": "1.28.2",
     "createdTime": 1787942985755,
     "modifiedTime": 1787942985755,
-    "lastModifiedBy": "OX4yvkc0FcRTWOpP"
+    "lastModifiedBy": null
   },
   "categories": [],
   "_id": "922VxkBokG4LTtRN",

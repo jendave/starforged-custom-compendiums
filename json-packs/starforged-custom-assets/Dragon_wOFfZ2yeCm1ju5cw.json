@@ -55,8 +55,7 @@
   "img": "modules/starforged-custom-oracles/assets/spiked-dragon-head.svg",
   "effects": [],
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "flags": {
     "foundry-ironsworn": {
@@ -73,7 +72,7 @@
     "systemVersion": "1.25.4",
     "createdTime": 1757906519193,
     "modifiedTime": 1759637271057,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "_id": "wOFfZ2yeCm1ju5cw",

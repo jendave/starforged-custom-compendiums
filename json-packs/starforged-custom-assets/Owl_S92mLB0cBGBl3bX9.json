@@ -64,7 +64,7 @@
     "systemVersion": "1.25.4",
     "createdTime": 1760850102178,
     "modifiedTime": 1760850102178,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": {
       "worldId": "starforged-development",
       "uuid": null,
@@ -75,9 +75,7 @@
   },
   "sort": 381250,
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3,
-    "SniXtKGZgRZMhSUB": 3
+    "default": 0
   },
   "_id": "S92mLB0cBGBl3bX9",
   "_key": "!items!S92mLB0cBGBl3bX9"

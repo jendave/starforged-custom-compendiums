@@ -52,8 +52,7 @@
   "effects": [],
   "sort": 600000,
   "ownership": {
-    "default": 0,
-    "SniXtKGZgRZMhSUB": 3
+    "default": 0
   },
   "flags": {
     "foundry-ironsworn": {
@@ -70,7 +69,7 @@
     "systemVersion": "1.24.3",
     "createdTime": 1727721162224,
     "modifiedTime": 1758310673780,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "_key": "!items!70aef39e95ed202f"

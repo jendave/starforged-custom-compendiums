@@ -45,8 +45,7 @@
   "img": "modules/starforged-custom-oracles/assets/raise-zombie.svg",
   "effects": [],
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "flags": {
     "foundry-ironsworn": {
@@ -63,7 +62,7 @@
     "systemVersion": "1.25.4",
     "createdTime": 1757906595534,
     "modifiedTime": 1759907271118,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "_id": "KLsDPA3Ys37UsMZu",

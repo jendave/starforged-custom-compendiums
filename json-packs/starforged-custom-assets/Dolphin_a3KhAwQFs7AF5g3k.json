@@ -55,8 +55,7 @@
   "img": "modules/starforged-custom-oracles/assets/dolphin.svg",
   "effects": [],
   "ownership": {
-    "default": 0,
-    "MmM06BuCrG9h1GLg": 3
+    "default": 0
   },
   "flags": {
     "foundry-ironsworn": {
@@ -73,7 +72,7 @@
     "systemVersion": "1.25.4",
     "createdTime": 1757906517920,
     "modifiedTime": 1759636256868,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "_id": "a3KhAwQFs7AF5g3k",

@@ -373,8 +373,7 @@
   "displayRoll": true,
   "folder": "1KR2VxOTlreYlY2D",
   "ownership": {
-    "default": 0,
-    "S0d41AhaDywX0Vut": 3
+    "default": 0
   },
   "flags": {
     "core": {}
@@ -385,7 +384,7 @@
     "coreVersion": "13.350",
     "createdTime": 1710542145653,
     "modifiedTime": 1758056728142,
-    "lastModifiedBy": "MmM06BuCrG9h1GLg",
+    "lastModifiedBy": null,
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null

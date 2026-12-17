@@ -2018,7 +2018,7 @@
         "coreVersion": "13.351",
         "systemId": "foundry-ironsworn",
         "systemVersion": "1.28.2",
-        "lastModifiedBy": "OX4yvkc0FcRTWOpP",
+        "lastModifiedBy": null,
         "modifiedTime": 1788645087266
       },
       "documentUuid": "Compendium.starforged-custom-oracles.starforgedcustomoracles.RollTable.cu4r5PGH994hXIsE",
@@ -2459,7 +2459,7 @@
         "systemVersion": "1.28.2",
         "createdTime": 1788644985187,
         "modifiedTime": 1788645111724,
-        "lastModifiedBy": "OX4yvkc0FcRTWOpP"
+        "lastModifiedBy": null
       },
       "documentUuid": "Compendium.starforged-custom-oracles.starforgedcustomoracles.RollTable.cu4r5PGH994hXIsE",
       "_key": "!tables.results!cu4r5PGH994hXIsE.kRJ1ft3FEW8eQszK"
@@ -2470,8 +2470,7 @@
   "replacement": true,
   "displayRoll": true,
   "ownership": {
-    "default": 0,
-    "OX4yvkc0FcRTWOpP": 3
+    "default": 0
   },
   "flags": {},
   "_stats": {
@@ -2483,7 +2482,7 @@
     "systemVersion": "1.28.2",
     "createdTime": 1788644775194,
     "modifiedTime": 1789609341555,
-    "lastModifiedBy": "OX4yvkc0FcRTWOpP"
+    "lastModifiedBy": null
   },
   "_id": "cu4r5PGH994hXIsE",
   "sort": 400000,

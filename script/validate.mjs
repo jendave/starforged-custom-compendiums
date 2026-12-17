@@ -195,6 +195,28 @@ export function checkMacro(command) {
 }
 
 /**
+ * Check a document carries no user ids from the world it was exported from: `ownership` may only hold `default`,
+ * and `_stats.lastModifiedBy` must be empty, in the document and everything embedded in it. A macro's `author` is
+ * required and Foundry replaces it with the importing user, so it is not checked.
+ * @param {object} doc
+ * @returns {string[]}
+ */
+export function checkPersonalIds(doc) {
+    const problems = [];
+    const visit = (node, label) => {
+        const users = Object.keys(node.ownership ?? {}).filter((key) => key !== "default");
+        if (users.length) problems.push(`${label} ownership names user ${users.join(", ")}; keep only "default"`);
+        const editor = node._stats?.lastModifiedBy;
+        if (editor) problems.push(`${label} _stats.lastModifiedBy is ${editor}`);
+        for (const key of ["results", "pages", "items", "effects"]) {
+            for (const child of node[key] ?? []) visit(child, `${key.slice(0, -1)} ${child._id}`);
+        }
+    };
+    visit(doc, "document");
+    return problems;
+}
+
+/**
  * Every link target in a document: enricher links in its text and the UUIDs of document results.
  * @param {object} doc
  * @returns {string[]} Targets, without the leading "Compendium." where they have one.
@@ -277,6 +299,7 @@ export function validate(root = ROOT) {
 
             const expectedKey = isFolder(doc) ? `!folders!${doc._id}` : `!${KEY_PREFIX[type]}!${doc._id}`;
             if (doc._key !== expectedKey) errors.push(`${where}: _key is ${doc._key}, expected ${expectedKey}`);
+            for (const problem of checkPersonalIds(doc)) errors.push(`${where}: ${problem}`);
             if (isFolder(doc)) continue;
 
             if (type === "RollTable") {
