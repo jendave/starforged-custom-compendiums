@@ -2,9 +2,12 @@
 
 [Starforged Custom Compendiums](https://foundryvtt.com/packages/starforged-custom-oracles)
 
-## [4.0.1](https://github.com/jendave/starforged-custom-compendiums/blob/main/CHANGELOG.md) (2026-12-17)
+## [4.1.0](https://github.com/jendave/starforged-custom-compendiums/blob/main/CHANGELOG.md) (2026-12-19)
 
+* Add an `Add <author>'s resources` game setting for each author with assets or moves (cdoghusk, GrimsonGrudgebringer, Iceyman, lemunde, Ludic Pen, nqjasmine, shawn-tomkin), each off by default: the author's assets and moves are listed in the character sheet's asset browser and move list, one category per compendium folder, without copying them into the Custom Assets and Custom Moves folders (which still work). Requires a version of the Ironsworn & Starforged system with compendium browser extensions.
+* Replace the `Add planets to Location dialog` game setting with one setting per author, so a world adds only the planet oracles it wants: `Add mjatthijs's resources` (the Exotic Planets), `Add ellie-valkyrie's resources` (the Better + Moons worlds) and `Add castelviator's resources` (the Exploration Oracle Arrays). A world that had the old setting on starts with the Exotic Planets and Better + Moons settings on. The Exploration Oracle Arrays setting no longer needs the planets on to add the arrays to the Starforged planet types.
 * Removed the exporting user's id from the ownership and last-modified fields of every compendium entry. `npm run validate` now rejects them.
+* Gave the Failure Moves and GrimsonGrudgebringer move folders colors, so every move list category has a colored border.
 
 ## [4.0.0](https://github.com/jendave/starforged-custom-compendiums/blob/main/CHANGELOG.md) (2026-12-16)
 

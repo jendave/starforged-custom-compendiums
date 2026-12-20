@@ -21,12 +21,30 @@
         "Hint": "Add a Faction button to the Create Actor dialog to create factions from the Sundered Isles oracles. The Sundered Isles ruleset must be enabled to use this button."
       },
       "LocationPlanets": {
-        "Name": "Add planets to Location dialog",
-        "Hint": "Add the Exotic Planets by mjatthijs, and the Dust Ring and Exotic Worlds from Better + Moons, to the planet types of Location actors, each with its own oracles. With the Starsmith module active, every planet type also gets the Exploration Oracle Arrays by Castelviator. Requires a version of the Ironsworn & Starforged system with location sheet extensions."
+        "Name": "Add planets to Location dialog (4.0)",
+        "Hint": "Replaced by the per-author location settings, which default to this one."
+      },
+      "LocationExoticPlanets": {
+        "Name": "Add mjatthijs's resources",
+        "Hint": "Add the Exotic Planets by mjatthijs to the planet types of Location actors."
+      },
+      "LocationBetterMoons": {
+        "Name": "Add ellie-valkyrie's resources",
+        "Hint": "Add the Dust Ring and Exotic Worlds from Better + Moons by ellie-valkyrie to the planet types."
       },
       "LocationArrays": {
-        "Name": "Add Exploration Oracle Arrays to Location dialog",
-        "Hint": "With \"Add planets to Location dialog\" on, add the Exploration Oracle Arrays by Castelviator (Feature, Peril and Opportunity) to every planet type that has them. Their results are links to other oracles, mostly from Starsmith."
+        "Name": "Add castelviator's resources",
+        "Hint": "Add the Exploration Oracle Arrays by castelviator (Feature, Peril and Opportunity) to every planet type that has them."
+      },
+      "BrowserAuthors": {
+        "browserCdoghusk": "Add cdoghusk's resources",
+        "browserGrimsonGrudgebringer": "Add GrimsonGrudgebringer's resources",
+        "browserIceyman": "Add Iceyman's resources",
+        "browserLemunde": "Add lemunde's resources",
+        "browserLudicPen": "Add Ludic Pen's resources",
+        "browserNqjasmine": "Add nqjasmine's resources",
+        "browserShawnTomkin": "Add shawn-tomkin's resources",
+        "Hint": "List this author's assets in the asset browser and moves in the move list. Turn off if using Custom folders."
       }
     },
     "FACTION": {
@@ -105,6 +123,9 @@
         "better-moons-dust-ring": "Dust Ring World",
         "better-moons-exotic": "Exotic World"
       }
+    },
+    "BROWSER": {
+      "Title": "SF Custom"
     }
   }
 }

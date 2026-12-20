@@ -1,6 +1,6 @@
 /**
  * Adds the Exotic Planets by mjatthijs and the Dust Ring and Exotic Worlds of Better + Moons by ellie-valkyrie to the
- * Ironsworn & Starforged location sheet's planet types, and the Exploration Oracle Arrays by Castelviator to every
+ * Ironsworn & Starforged location sheet's planet types, and the Exploration Oracle Arrays by castelviator to every
  * planet type that has them while the Starsmith module is active.
  *
  * Uses two hooks the system calls while it builds the sheet:
@@ -8,14 +8,22 @@
  *   - ironswornLocationOracles:      the oracle buttons for the selected type
  * A system version that does not call them simply never shows the types, with nothing logged.
  *
- * Nothing is added unless the world turns on the "Add planets to Location dialog" setting, which is off by default,
- * so a world can use this module's compendiums with the system's own planet list.
+ * Each author's oracles have their own world setting, so a world adds only the authors it wants. They are off by
+ * default, except that a world which turned on the 4.0 "Add planets to Location dialog" setting keeps both sets of
+ * planet types until it changes them.
  *
  * The random planet type button is left alone. The exotic planets are meant to be rare and placed when the fiction
  * calls for one, so they are chosen from the list rather than rolled.
  */
 
-import { LOCATION_ARRAYS_SETTING, LOCATION_PLANETS_SETTING, MODULE_ID, SYSTEM_ID } from "./constants.js";
+import {
+    LOCATION_ARRAYS_SETTING,
+    LOCATION_BETTER_MOONS_SETTING,
+    LOCATION_EXOTIC_PLANETS_SETTING,
+    LOCATION_PLANETS_SETTING,
+    MODULE_ID,
+    SYSTEM_ID
+} from "./constants.js";
 import { isStarsmithAvailable } from "./faction-settings.js";
 import { BETTER_MOONS_PLANETS } from "./better-moons-planets.js";
 import { EXOTIC_PLANETS } from "./exotic-planets.js";
@@ -75,36 +83,53 @@ export function planetOracles(planet, region) {
 
 /**
  * Every planet type this module adds, in one shape: the type list entry, the lang/en.json key of the heading it is
- * listed under, and the oracle rows for a region.
- * @type {{value: string, label: string, group: string, image: string, names?: string,
+ * listed under, the setting that adds it, and the oracle rows for a region.
+ * @type {{value: string, label: string, group: string, setting: string, image: string, names?: string,
  *     rows: (region: string) => object[][]}[]}
  */
 export const PLANET_TYPES = [
     ...EXOTIC_PLANETS.map((planet) => ({
         ...planet,
         group: "SFCC.LOCATION.GROUP.ExoticPlanets",
+        setting: LOCATION_EXOTIC_PLANETS_SETTING,
         rows: (region) => planetOracles(planet, region)
     })),
     ...BETTER_MOONS_PLANETS.map((planet) => ({
         ...planet,
         group: "SFCC.LOCATION.GROUP.BetterMoons",
+        setting: LOCATION_BETTER_MOONS_SETTING,
         rows: () =>
             planet.rows.map((row) => row.map(({ title, table, ...options }) => oracleSpec(title, table, options)))
     }))
 ];
 
 /**
- * The Castelviator array row for a planet type: Feature, Peril and Opportunity arrays.
+ * The planet types whose author's setting is on.
+ * @returns {typeof PLANET_TYPES}
+ */
+export function enabledPlanetTypes() {
+    return PLANET_TYPES.filter((planet) => game.settings.get(MODULE_ID, planet.setting));
+}
+
+/**
+ * Whether the Exploration Oracle Arrays are added: the setting is only registered while Starsmith is active.
+ * @returns {boolean}
+ */
+export function arraysEnabled() {
+    return isStarsmithAvailable() && Boolean(game.settings.get(MODULE_ID, LOCATION_ARRAYS_SETTING));
+}
+
+/**
+ * The castelviator array row for a planet type: Feature, Peril and Opportunity arrays.
  *
  * Their rows link mostly to Starsmith's oracles, so the row is only offered while that module is active, and only
- * while the world's "Add Exploration Oracle Arrays" setting is on.
+ * while the world's setting for them is on.
  * @param {string|null} klass   The planet type.
  * @returns {object[][]} One row, or none for a type without arrays, without Starsmith or with the setting off.
  */
 export function explorationRows(klass) {
     const arrays = EXPLORATION_ARRAYS[klass];
-    if (!arrays || !isStarsmithAvailable()) return [];
-    if (!game.settings.get(MODULE_ID, LOCATION_ARRAYS_SETTING)) return [];
+    if (!arrays || !arraysEnabled()) return [];
     return [
         [
             oracleSpec("Feature (array)", arrays.feature),
@@ -124,7 +149,7 @@ export function explorationRows(klass) {
  */
 export function addPlanetTypes({ subtype, options }) {
     if (subtype !== "planet") return;
-    const added = PLANET_TYPES.filter((planet) => !options.some((option) => option.value === planet.value)).map(
+    const added = enabledPlanetTypes().filter((planet) => !options.some((option) => option.value === planet.value)).map(
         (planet) => ({
             value: planet.value,
             label: game.i18n.localize(planet.label),
@@ -151,7 +176,7 @@ export function addPlanetOracles({ subtype, klass, region, oracles }) {
     const typeSpecific = (row) => row.some((oracle) => oracle.requiresKlass);
     const arrays = explorationRows(klass);
 
-    const planet = PLANET_TYPES.find((candidate) => candidate.value === klass);
+    const planet = enabledPlanetTypes().find((candidate) => candidate.value === klass);
     if (planet) {
         const generic = oracles.filter((row) => !typeSpecific(row));
         oracles.splice(0, oracles.length, ...planet.rows(region), ...arrays, ...generic);
@@ -164,32 +189,40 @@ export function addPlanetOracles({ subtype, klass, region, oracles }) {
 }
 
 /**
- * Register the "Add planets to Location dialog" setting, and with Starsmith active the "Add Exploration Oracle Arrays"
- * setting. Changing either reloads the world, since the sheet only asks for its planet types when it is built.
+ * Register the setting for each author's planet oracles: the Exotic Planets, the Better + Moons worlds and, with
+ * Starsmith active, the Exploration Oracle Arrays. Changing one reloads the world, since the sheet only asks for its
+ * planet types when it is built.
+ *
+ * The hidden 4.0 setting that added both sets of planet types is registered first, so the two that replace it can
+ * default to its value: a world that had the planets on keeps them, and one that never chose stays off.
  */
 export function registerLocationPlanetsSetting() {
-    game.settings.register(MODULE_ID, LOCATION_PLANETS_SETTING, {
-        name: "SFCC.SETTINGS.LocationPlanets.Name",
-        hint: "SFCC.SETTINGS.LocationPlanets.Hint",
-        scope: "world",
-        config: true,
-        type: Boolean,
-        default: false,
-        requiresReload: true
-    });
-
-    // Offered only where the arrays' oracles are: without Starsmith the setting would change nothing.
-    if (isStarsmithAvailable()) {
-        game.settings.register(MODULE_ID, LOCATION_ARRAYS_SETTING, {
-            name: "SFCC.SETTINGS.LocationArrays.Name",
-            hint: "SFCC.SETTINGS.LocationArrays.Hint",
+    const register = (key, label, defaultValue = false, config = true) =>
+        game.settings.register(MODULE_ID, key, {
+            name: `SFCC.SETTINGS.${label}.Name`,
+            hint: `SFCC.SETTINGS.${label}.Hint`,
             scope: "world",
-            config: true,
+            config,
             type: Boolean,
-            default: false,
+            default: defaultValue,
             requiresReload: true
         });
-    }
+
+    register(LOCATION_PLANETS_SETTING, "LocationPlanets", false, false);
+    const legacy = Boolean(game.settings.get(MODULE_ID, LOCATION_PLANETS_SETTING));
+    register(LOCATION_EXOTIC_PLANETS_SETTING, "LocationExoticPlanets", legacy);
+    register(LOCATION_BETTER_MOONS_SETTING, "LocationBetterMoons", legacy);
+
+    // Offered only where the arrays' oracles are: without Starsmith the setting would change nothing.
+    if (isStarsmithAvailable()) register(LOCATION_ARRAYS_SETTING, "LocationArrays");
+}
+
+/**
+ * Whether any of the location settings is on, so the hooks have something to add.
+ * @returns {boolean}
+ */
+export function anyLocationOracles() {
+    return enabledPlanetTypes().length > 0 || arraysEnabled();
 }
 
 // The system is only known once Foundry starts, after module scripts load, so the check waits for "init".
@@ -197,7 +230,7 @@ if (globalThis.Hooks) {
     Hooks.once("init", () => {
         if (game.system?.id !== SYSTEM_ID) return;
         registerLocationPlanetsSetting();
-        if (!game.settings.get(MODULE_ID, LOCATION_PLANETS_SETTING)) return;
+        if (!anyLocationOracles()) return;
         Hooks.on("ironswornLocationKlassOptions", addPlanetTypes);
         Hooks.on("ironswornLocationOracles", addPlanetOracles);
     });

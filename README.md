@@ -29,6 +29,10 @@ Or use this URL and click on `Install`:
 https://github.com/jendave/starforged-custom-compendiums/releases/latest/download/module.json
 ```
 
+### Assets and Moves in the Character Sheet
+
+Turn on an author's `Add <author>'s resources` game setting (each off by default) to list that author's assets in the character sheet's asset browser and moves in the move list, in their Starforged sections, without copying anything. There is one setting for each author with assets or moves: cdoghusk, GrimsonGrudgebringer, Iceyman, lemunde, Ludic Pen, nqjasmine and shawn-tomkin, so a world lists only the authors it uses. Each compendium folder becomes a category, titled without the folders' `Assets by`, `Moves by`, `Assets` and `Moves` words, such as `SF Custom: Iceyman / Path`. This needs a version of the Ironsworn & Starforged system with compendium browser extensions. The Custom Assets and Custom Moves folders below still work, whether the settings are on or off; leave an author's setting off if you already copy their items there, or they will be listed twice.
+
 ### Use Custom Folders to add Oracles, Assets and Moves to the Character Sheet
 
 * Use the following method to integrate the `Starforged Custom Oracles` into the character sheet.
@@ -97,13 +101,17 @@ https://github.com/jendave/starforged-custom-compendiums/releases/latest/downloa
 
 #### Exotic Planets on the Location Sheet
 
-* Turn this on with the `Add planets to Location dialog` game setting (Game Settings → Configure Settings → Starforged Custom Compendiums). It is off by default, so the module's compendiums can be used without changing the system's planet list. Changing it reloads the world.
+* Each author's oracles have their own game setting (Game Settings → Configure Settings → Starforged Custom Compendiums), so a world adds only the ones it wants. They are off by default, so the module's compendiums can be used without changing the system's planet list. Changing one reloads the world.
+  * `Add mjatthijs's resources`: the Exotic Planets
+  * `Add ellie-valkyrie's resources`: the Better + Moons worlds
+  * `Add castelviator's resources`: the Exploration Oracle Arrays, only shown while the [Starsmith Expanded Oracles](https://foundryvtt.com/packages/starsmith-expanded-oracles) module is active
+  * A world that turned on the 4.0 `Add planets to Location dialog` setting starts with the first two on.
 * The [Exotic Planets](https://mjatthijs.itch.io/exoticplanetoracles) by mjatthijs appear in the planet type list of a Planet location: Artificial, Crystal, Extradimensional, Living, Metallic and Rogue Planets, listed under an `Exotic Planets` heading after the Starforged types.
   * Choosing one shows its own Atmosphere, Observed from Space, Settlements, Life and Planetside Feature oracles, and First Look and the random name button use them too. The Peril and Opportunity oracles stay as they are.
-  * The Dust Ring World and Exotic World from [Better + Moons](https://ellie-valkyrie.itch.io/sfbm) by ellie-valkyrie also appear, under a `Better + Moons` heading, with their own Atmosphere, Feature, Peril and Opportunity oracles (Dust Ring) or Descriptor and Feature oracles (Exotic). They have no name tables, so they have no random name button.
-  * The random planet type button never rolls these types: exotic planets are meant to be rare. Pick one from the list when the fiction calls for it.
-  * With the [Starsmith Expanded Oracles](https://foundryvtt.com/packages/starsmith-expanded-oracles) module active, every planet type, Starforged and exotic, also gets the [Exploration Oracle Arrays](https://castelviator.itch.io/exploration-oracle-arrays) by Castelviator: Feature, Peril and Opportunity array buttons. An array rolls a link to another oracle, which you click to roll. Turn these on with the `Add Exploration Oracle Arrays to Location dialog` game setting, which is off by default and only shown while Starsmith is active.
-  * Requires a version of the Ironsworn & Starforged system with location sheet extensions. With older versions the list is unchanged.
+* The Dust Ring World and Exotic World from [Better + Moons](https://ellie-valkyrie.itch.io/sfbm) by ellie-valkyrie appear under a `Better + Moons` heading, with their own Atmosphere, Feature, Peril and Opportunity oracles (Dust Ring) or Descriptor and Feature oracles (Exotic). They have no name tables, so they have no random name button.
+* The random planet type button never rolls these types: exotic planets are meant to be rare. Pick one from the list when the fiction calls for it.
+* The [Exploration Oracle Arrays](https://castelviator.itch.io/exploration-oracle-arrays) by castelviator add Feature, Peril and Opportunity array buttons to every Starforged planet type, and to the Exotic Planets and the Dust Ring World while their settings are on. An array rolls a link to another oracle, mostly Starsmith's, which you click to roll.
+* Requires a version of the Ironsworn & Starforged system with location sheet extensions. With older versions the list is unchanged.
 
 #### Impacts & Combat Positions
 

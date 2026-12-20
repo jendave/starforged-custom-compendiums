@@ -10,6 +10,7 @@ import { EXPLORATION_ARRAYS } from "../esmodules/exploration-arrays.js";
 import {
     addPlanetOracles,
     addPlanetTypes,
+    enabledPlanetTypes,
     explorationRows,
     planetOracles,
     PLANET_TYPES,
@@ -98,9 +99,12 @@ describe("BETTER_MOONS_PLANETS", () => {
 const LANG = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, "../lang/en.json"), "utf8"));
 const translate = (key) => key.split(".").reduce((node, part) => node?.[part], LANG);
 
+/** Both planet type settings on. */
+const PLANETS_ON = { locationExoticPlanets: true, locationBetterMoons: true };
+
 /** Stub `game` with an i18n that reads lang/en.json, falling back to the key the way Foundry does. */
-function stubLocalized() {
-    const game = stubGame();
+function stubLocalized(settings = PLANETS_ON) {
+    const game = stubGame({ settings });
     game.i18n.localize = (key) => translate(key) ?? key;
     return game;
 }
@@ -176,6 +180,20 @@ describe("addPlanetTypes", () => {
         addPlanetTypes({ subtype: "settlement", options });
         expect(options).toEqual([{ value: "orbital", label: "Orbital" }]);
     });
+
+    it("adds only the types of the authors whose settings are on", () => {
+        for (const [settings, planets] of [
+            [{ locationExoticPlanets: true }, EXOTIC_PLANETS],
+            [{ locationBetterMoons: true }, BETTER_MOONS_PLANETS],
+            [{}, []]
+        ]) {
+            stubLocalized(settings);
+            const options = [];
+            addPlanetTypes({ subtype: "planet", options });
+            expect(options.map((o) => o.value).sort()).toEqual(planets.map((p) => p.value).sort());
+            expect(enabledPlanetTypes().map((p) => p.value).sort()).toEqual(planets.map((p) => p.value).sort());
+        }
+    });
 });
 
 /** The Starforged planet types the system offers. */
@@ -223,7 +241,7 @@ describe("explorationRows", () => {
 });
 
 describe("addPlanetOracles", () => {
-    beforeEach(() => stubGame());
+    beforeEach(() => stubGame({ settings: PLANETS_ON }));
 
     it("replaces the type-specific rows and keeps Peril and Opportunity", () => {
         const oracles = systemRows();
@@ -263,7 +281,7 @@ describe("addPlanetOracles", () => {
     });
 
     it("adds the arrays after an exotic planet's own rows, with Starsmith active", () => {
-        stubGame({ modules: [STARSMITH_ID], settings: { locationArrays: true } });
+        stubGame({ modules: [STARSMITH_ID], settings: { ...PLANETS_ON, locationArrays: true } });
         const oracles = systemRows();
         addPlanetOracles({ subtype: "planet", klass: "exotic-crystal", region: "terminus", oracles });
         const crystal = EXOTIC_PLANETS.find((planet) => planet.value === "exotic-crystal");
@@ -294,7 +312,7 @@ describe("addPlanetOracles", () => {
     });
 
     it("adds the Dust Ring World's arrays with Starsmith active, and none for the Exotic World", () => {
-        stubGame({ modules: [STARSMITH_ID], settings: { locationArrays: true } });
+        stubGame({ modules: [STARSMITH_ID], settings: { ...PLANETS_ON, locationArrays: true } });
         const dustRing = systemRows();
         addPlanetOracles({ subtype: "planet", klass: "better-moons-dust-ring", region: "terminus", oracles: dustRing });
         expect(dustRing[2]).toEqual(explorationRows("better-moons-dust-ring")[0]);
@@ -302,6 +320,20 @@ describe("addPlanetOracles", () => {
         const exotic = systemRows();
         addPlanetOracles({ subtype: "planet", klass: "better-moons-exotic", region: "terminus", oracles: exotic });
         expect(exotic.map((row) => row[0].title)).toEqual(["Exotic descriptor", "peril/lifebearing", "peril/lifeless"]);
+    });
+
+    it("leaves a type alone while its author's setting is off", () => {
+        stubGame({ settings: { locationBetterMoons: true } });
+        const oracles = systemRows();
+        addPlanetOracles({ subtype: "planet", klass: "exotic-crystal", region: "terminus", oracles });
+        expect(oracles).toEqual(systemRows());
+    });
+
+    it("adds the arrays to a Starforged type with both planet settings off", () => {
+        stubGame({ modules: [STARSMITH_ID], settings: { locationArrays: true } });
+        const oracles = systemRows();
+        addPlanetOracles({ subtype: "planet", klass: "desert", region: "terminus", oracles });
+        expect(oracles[3]).toEqual(explorationRows("desert")[0]);
     });
 
     it("leaves the system's own planet types and other subtypes alone", () => {
@@ -319,10 +351,11 @@ describe("addPlanetOracles", () => {
 
 describe("hook registration", () => {
     /**
-     * Load the script under a system, with the world's "Add planets to Location dialog" setting as given.
+     * Load the script under a system, with the world's stored setting values as given; a setting with no stored
+     * value reads its registered default, as Foundry's does.
      * @returns {Promise<{registered: string[], settings: object[]}>}
      */
-    async function load(systemId, enabled = false, starsmith = false) {
+    async function load(systemId, stored = {}, starsmith = false) {
         vi.resetModules();
         const registered = [];
         const settings = [];
@@ -339,8 +372,12 @@ describe("hook registration", () => {
             modules: new Map(starsmith ? [[STARSMITH_ID, { active: true }]] : []),
             settings: {
                 register: (namespace, key, config) => settings.push({ namespace, key, ...config }),
-                get: (namespace, key) =>
-                    namespace === "starforged-custom-oracles" && key === "locationPlanets" && enabled
+                get: (namespace, key) => {
+                    expect(namespace).toBe("starforged-custom-oracles");
+                    const setting = settings.find((s) => s.key === key);
+                    if (!setting) throw new Error(`${key} is not registered`);
+                    return key in stored ? stored[key] : setting.default;
+                }
             }
         });
         await import("../esmodules/location-planets.js");
@@ -348,58 +385,53 @@ describe("hook registration", () => {
         return { registered, settings };
     }
 
-    it("registers the setting, off by default and localized from en.json", async () => {
+    const HOOKS = ["once:init", "on:ironswornLocationKlassOptions", "on:ironswornLocationOracles"];
+
+    it("registers a localized setting per author, off by default, and the 4.0 one hidden", async () => {
+        const { settings } = await load("foundry-ironsworn", {}, true);
+        expect(settings.map((s) => [s.key, s.config, s.default])).toEqual([
+            ["locationPlanets", false, false],
+            ["locationExoticPlanets", true, false],
+            ["locationBetterMoons", true, false],
+            ["locationArrays", true, false]
+        ]);
+        for (const setting of settings) {
+            expect(setting).toMatchObject({ scope: "world", type: Boolean, requiresReload: true });
+            expect(typeof translate(setting.name), setting.name).toBe("string");
+            expect(typeof translate(setting.hint), setting.hint).toBe("string");
+        }
+        expect(translate(settings[1].name)).toBe("Add mjatthijs's resources");
+        expect(translate(settings[2].name)).toBe("Add ellie-valkyrie's resources");
+        expect(translate(settings[3].name)).toBe("Add castelviator's resources");
+    });
+
+    it("registers no arrays setting without Starsmith", async () => {
         const { settings } = await load("foundry-ironsworn");
-        expect(settings).toEqual([
-            {
-                namespace: "starforged-custom-oracles",
-                key: "locationPlanets",
-                name: "SFCC.SETTINGS.LocationPlanets.Name",
-                hint: "SFCC.SETTINGS.LocationPlanets.Hint",
-                scope: "world",
-                config: true,
-                type: Boolean,
-                default: false,
-                requiresReload: true
-            }
-        ]);
-        const lang = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, "../lang/en.json"), "utf8"));
-        expect(lang.SFCC.SETTINGS.LocationPlanets.Name).toBe("Add planets to Location dialog");
-        expect(lang.SFCC.SETTINGS.LocationPlanets.Hint).toBeTruthy();
+        expect(settings.map((s) => s.key)).not.toContain("locationArrays");
     });
 
-    it("registers the arrays setting with Starsmith active, off by default and localized from en.json", async () => {
-        const { settings } = await load("foundry-ironsworn", false, true);
-        expect(settings.map((setting) => setting.key)).toEqual(["locationPlanets", "locationArrays"]);
-        expect(settings[1]).toEqual({
-            namespace: "starforged-custom-oracles",
-            key: "locationArrays",
-            name: "SFCC.SETTINGS.LocationArrays.Name",
-            hint: "SFCC.SETTINGS.LocationArrays.Hint",
-            scope: "world",
-            config: true,
-            type: Boolean,
-            default: false,
-            requiresReload: true
-        });
-        const lang = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, "../lang/en.json"), "utf8"));
-        expect(lang.SFCC.SETTINGS.LocationArrays.Name).toBe("Add Exploration Oracle Arrays to Location dialog");
-        expect(lang.SFCC.SETTINGS.LocationArrays.Hint).toBeTruthy();
+    it("defaults both planet settings on in a world that turned on the 4.0 setting", async () => {
+        const { settings, registered } = await load("foundry-ironsworn", { locationPlanets: true });
+        expect(settings.filter((s) => s.config).map((s) => s.default)).toEqual([true, true]);
+        expect(registered).toEqual(HOOKS);
     });
 
-    it("adds nothing to the location sheet while the setting is off", async () => {
-        expect((await load("foundry-ironsworn", false)).registered).toEqual(["once:init"]);
+    it("adds nothing to the location sheet while every setting is off", async () => {
+        expect((await load("foundry-ironsworn", {}, true)).registered).toEqual(["once:init"]);
     });
 
-    it("registers the location hooks when the setting is on", async () => {
-        expect((await load("foundry-ironsworn", true)).registered).toEqual([
-            "once:init",
-            "on:ironswornLocationKlassOptions",
-            "on:ironswornLocationOracles"
-        ]);
+    it("registers the location hooks when any one setting is on", async () => {
+        for (const key of ["locationExoticPlanets", "locationBetterMoons", "locationArrays"]) {
+            expect((await load("foundry-ironsworn", { [key]: true }, true)).registered, key).toEqual(HOOKS);
+        }
+    });
+
+    it("ignores a stored arrays setting without Starsmith", async () => {
+        expect((await load("foundry-ironsworn", { locationArrays: true })).registered).toEqual(["once:init"]);
     });
 
     it("registers no setting and no hooks under another system", async () => {
-        expect(await load("sfrpg", true)).toEqual({ registered: ["once:init"], settings: [] });
+        const loaded = await load("sfrpg", { locationExoticPlanets: true });
+        expect(loaded).toEqual({ registered: ["once:init"], settings: [] });
     });
 });
